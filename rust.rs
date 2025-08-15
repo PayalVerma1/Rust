@@ -329,11 +329,16 @@
 //     println!("{}",x);
 //   }
 // }
-fn main(){
-   let vec=vec![2,3,4,5];
-  let iter=vec.iter();
-  let iter2=iter.filter(|x| **x%2==0).map(|x| x+1);
-  for x in iter2{
-    println!("{}",x);
-  }
+// fn main(){
+//    let vec=vec![2,3,4,5];
+//   let iter=vec.iter();
+//   let iter2=iter.filter(|x| **x%2==0).map(|x| x+1);
+//   for x in iter2{
+//     println!("{}",x);
+//   }
+// }
+fn main (){
+  let word=String::from("Payal");
+  let word2=&word[0..2];
+  println!("The first two characters are: {}", word2);
 }
